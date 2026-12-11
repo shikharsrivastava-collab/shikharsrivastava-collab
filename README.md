@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,15:7B2FF7,30:FF2E88,45:FFB800,60:00FF9D,75:FF2E88,90:7B2FF7,100:00D4FF&height=360&section=header&text=SHAURYA%20SHUKLA&fontSize=78&fontColor=ffffff&fontAlignY=38&desc=%3E%20OSINT%20TOOL%20DEVELOPER%20%C2%B7%20FULL%20STACK%20ENGINEER%20%C2%B7%20API%20CREATOR&descSize=20&descAlignY=60&animation=twinkling&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,15:7B2FF7,30:FF2E88,45:FFB800,60:00FF9D,75:FF2E88,90:7B2FF7,100:00D4FF&height=360&section=header&text=SHIKHAR%20SRIVASTAVA&fontSize=78&fontColor=ffffff&fontAlignY=38&desc=%3E%20OSINT%20TOOL%20DEVELOPER%20%C2%B7%20FULL%20STACK%20ENGINEER%20%C2%B7%20API%20CREATOR&descSize=20&descAlignY=60&animation=twinkling&reversal=true" width="100%"/>
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2300&pause=550&color=00D4FF&center=true&vCenter=true&width=860&height=64&lines=%24+whoami+%3D%3E+shaurya.shukla;%24+cat+skills.txt+%7C+grep+osint;%24+python+build.py+--target%3Dthe+web;%24+node+server.js+%26%26+ship(it);%24+echo+%22let%27s+build+something+legendary%22" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2300&pause=550&color=00D4FF&center=true&vCenter=true&width=860&height=64&lines=%24+whoami+%3D%3E+SHIKHAR.SRIVASTAVA;%24+cat+skills.txt+%7C+grep+osint;%24+python+build.py+--target%3Dthe+web;%24+node+server.js+%26%26+ship(it);%24+echo+%22let%27s+build+something+legendary%22" alt="typing"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=700&color=FF2E88&center=true&vCenter=true&width=760&height=44&lines=Python+%7C+C+%7C+Java+%7C+JavaScript+%7C+TypeScript;Node.js+%7C+React+%7C+Flask+%7C+MongoDB+%7C+MySQL;OSINT+%7C+APIs+%7C+Automation+%7C+Full+Stack;Security+%7C+Scale+%7C+Speed+%7C+Ship+It" alt="stack typing"/>
 
@@ -21,7 +21,7 @@
 <a href="https://github.com/shikharsrivastava-collab">
   <img src="https://img.shields.io/github/followers/shikharsrivastava-collab?style=for-the-badge&logo=github&color=00D4FF&labelColor=0d1117&label=FOLLOWERS"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=ShauryaShukla&style=for-the-badge&color=FF2E88&labelColor=0d1117&label=VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=&style=for-the-badge&color=FF2E88&labelColor=0d1117&label=VISITORS"/>
 <img src="https://img.shields.io/badge/STATUS-ONLINE%20%26%20SHIPPING-00FF9D?style=for-the-badge&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-7B2FF7?style=for-the-badge&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/COFFEE-FUELED-FFB800?style=for-the-badge&labelColor=0d1117"/>
