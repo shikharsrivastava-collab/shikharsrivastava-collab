@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,15:7B2FF7,30:FF2E88,45:FFB800,60:00FF9D,75:FF2E88,90:7B2FF7,100:00D4FF&height=360&section=header&text=SHIKHAR%20SRIVASTAVA&fontSize=78&fontColor=ffffff&fontAlignY=38&desc=%3E%20OSINT%20TOOL%20DEVELOPER%20%C2%B7%20FULL%20STACK%20ENGINEER%20%C2%B7%20API%20CREATOR&descSize=20&descAlignY=60&animation=twinkling&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,15:7B2FF7,30:FF2E88,45:FFB800,60:00FF9D,75:FF2E88,90:7B2FF7,100:00D4FF&height=360&section=header&text=SHIKHAR%20SRIVASTAVA&fontSize=78&fontColor=ffffff&fontAlignY=38&FULL%20STACK%20ENGINEER%20%C2%B7%20API%20CREATOR&descSize=20&descAlignY=60&animation=twinkling&reversal=true" width="100%"/>
 
 <br/>
 
-<img src="pngegg.png" alt="Shaurya Shukla" width="200"/>
+<img src="pngegg.png" alt="shikhar srivastava" width="200"/>
 
 <br/><br/>
 
@@ -40,7 +40,7 @@
 
 **I turn public data into intelligence, ideas into products, and APIs into ecosystems.**
 
-I am **Shikhar Srivastava** - an **OSINT tool developer**, **full stack web developer** and **API creator**.
+I am **Shikhar Srivastava** - an **full stack web developer** and **API creator**.
 I build fast, secure, animated web experiences, automate the boring stuff with Python, and go low-level with C when performance matters.
 
 </div>
@@ -77,7 +77,6 @@ I build fast, secure, animated web experiences, automate the boring stuff with P
 
 ### 🛠 Superpowers
 
-- 🕵 **OSINT Recon** - public data collection, correlation, enrichment
 - 🌐 **Full Stack Apps** - React front ends, Node + Flask back ends
 - 🔌 **API Architecture** - REST design, auth, rate limiting, docs
 - 🤖 **Automation** - Python scripts that never sleep
@@ -96,10 +95,6 @@ I build fast, secure, animated web experiences, automate the boring stuff with P
 <tr>
 <td width="33%" valign="top">
 
-### 🕵 OSINT Toolkit
-Multi-source intelligence collector that correlates public records into clean, actionable reports.
-
-`Python` `APIs` `Async`
 
 </td>
 <td width="33%" valign="top">
@@ -121,36 +116,10 @@ Documented, rate-limited REST API built for developers who hate surprises.
 </tr>
 </table>
 
-<div align="center">
 
-> **More projects live in the pinned repositories above. Click, explore, star.**
-
-</div>
 
 ---
 
-## Live Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ShauryaShukla&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=00D4FF&icon_color=FF2E88&text_color=ffffff"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShauryaShukla&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&langs_count=8"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ShauryaShukla&theme=radical&hide_border=true&background=0d1117&stroke=00D4FF&ring=FF2E88&fire=FF2E88&currStreakLabel=00D4FF"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ShauryaShukla&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShauryaShukla&theme=react-dark&bg_color=0d1117&color=00D4FF&line=FF2E88&point=ffffff&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
 
 ## 🧠 Currently Leveling Up
 
@@ -182,15 +151,9 @@ open_to:
 <a href="https://github.com/shikharsrivastava-collab/">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
 </a>
-<a href="https://shaurya-got-skills.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/>
-</a>
+
 <a href="https://instagram.com/hustler.ioo">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/>
 </a>
 
-<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B2FF7,100:FF2E88&height=140&section=footer&text=Thanks%20for%20stopping%20by%20%E2%80%94%20now%20go%20break%20something%20beautiful&fontSize=18&fontColor=ffffff&fontAlignY=72"/>
-
-</div>
