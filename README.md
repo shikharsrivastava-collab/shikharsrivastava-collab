@@ -18,8 +18,8 @@
 
 <br/>
 
-<a href="https://github.com/ShauryaShukla">
-  <img src="https://img.shields.io/github/followers/ShauryaShukla?style=for-the-badge&logo=github&color=00D4FF&labelColor=0d1117&label=FOLLOWERS"/>
+<a href="https://github.com/shikharsrivastava-collab">
+  <img src="https://img.shields.io/github/followers/shikharsrivastava-collab?style=for-the-badge&logo=github&color=00D4FF&labelColor=0d1117&label=FOLLOWERS"/>
 </a>
 <img src="https://komarev.com/ghpvc/?username=ShauryaShukla&style=for-the-badge&color=FF2E88&labelColor=0d1117&label=VISITORS"/>
 <img src="https://img.shields.io/badge/STATUS-ONLINE%20%26%20SHIPPING-00FF9D?style=for-the-badge&labelColor=0d1117"/>
@@ -40,7 +40,7 @@
 
 **I turn public data into intelligence, ideas into products, and APIs into ecosystems.**
 
-I am **Shaurya Shukla** - an **OSINT tool developer**, **full stack web developer** and **API creator**.
+I am **Shikhar Srivastava** - an **OSINT tool developer**, **full stack web developer** and **API creator**.
 I build fast, secure, animated web experiences, automate the boring stuff with Python, and go low-level with C when performance matters.
 
 </div>
@@ -174,18 +174,18 @@ open_to:
 
 <div align="center">
 
-<a href="mailto:shauryagotskills@gmail.com">
+<a href="mailto:shikharsrivastava8986@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/>
 </a>
 
 
-<a href="https://github.com/shauryagotskills">
+<a href="https://github.com/shikharsrivastava-collab/">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
 </a>
 <a href="https://shaurya-got-skills.vercel.app">
   <img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117"/>
 </a>
-<a href="https://instagram.com/lame.shaurya">
+<a href="https://instagram.com/hustler.ioo">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/>
 </a>
 
